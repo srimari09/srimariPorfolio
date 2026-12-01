@@ -16,7 +16,7 @@ A responsive personal portfolio built with:
 The phone number and email in the Contact section are dummy details.
 
 GitHub:
-https://github.com/green-java
+https://github.com/srimari09/
 
 To customize:
 - Edit content in `index.html`
